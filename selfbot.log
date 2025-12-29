@@ -1,0 +1,14 @@
+2025-12-29 23:37:35,584 - telethon.network.mtprotosender - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-12-29 23:37:38,196 - telethon.network.mtprotosender - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-12-29 23:37:49,528 - telethon.client.users - INFO - Phone migrated to 4
+2025-12-29 23:37:49,875 - telethon.client.telegrambaseclient - INFO - Reconnecting to new data center 4
+2025-12-29 23:37:50,196 - telethon.network.mtprotosender - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-12-29 23:37:50,197 - telethon.network.mtprotosender - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-12-29 23:37:50,197 - telethon.network.mtprotosender - INFO - Connecting to 149.154.167.92:443/TcpFull...
+2025-12-29 23:37:52,311 - telethon.network.mtprotosender - INFO - Connection to 149.154.167.92:443/TcpFull complete!
+2025-12-29 23:38:04,252 - __main__ - INFO - ✅ سلف بات شروع شد: @PL_KlLLER (ID: 6277394106)
+2025-12-29 23:38:04,544 - __main__ - INFO - بک‌آپ ایجاد شد: backups//backup_1767038884.db
+2025-12-29 23:38:04,544 - __main__ - ERROR - خطا در آپدیت پروفایل: 'TelegramClient' object has no attribute 'uid'
+2025-12-29 23:38:31,374 - telethon.client.updates - INFO - Got difference for account updates
+2025-12-29 23:38:38,578 - telethon.network.mtprotosender - INFO - Disconnecting from 149.154.167.92:443/TcpFull...
+2025-12-29 23:38:38,578 - telethon.network.mtprotosender - INFO - Disconnection from 149.154.167.92:443/TcpFull complete!
